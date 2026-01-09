@@ -137,6 +137,29 @@ This example exists only to demonstrate **flow abstraction**, not verification d
 
 ---
 
+## Getting Started
+
+### Run the demo
+
+```bash
+python run_demo.py
+```
+
+Artifacts are written to `artifacts/run_<timestamp>/iter_<####>/`.
+
+### Core vs plugins
+
+* Core orchestration lives in `univeriagent/core.py`.
+* Demo plugin implementations live in `univeriagent/plugins/dummy.py`.
+
+### Add a new plugin
+
+1. Create a new class in `univeriagent/plugins/` that implements one of the abstract
+   base classes defined in `univeriagent/core.py` (for example, `StimulusGenerator`).
+2. Swap the dummy plugin in `run_demo.py` with your new implementation.
+
+---
+
 ## Non-Goals (Explicitly Excluded)
 
 * Universal ISA modeling
